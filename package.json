@@ -1,0 +1,19 @@
+{
+  "name": "pitch-form-analyzer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "純粋な投球フォーム分析アプリ（プロ比較なし、少年〜アマチュア投手向け）。三層スコア（安全ゲート/ワークロード/フォーム）+ 撮影モード分離。設計: docs/design.md v2",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.2"
+  }
+}
