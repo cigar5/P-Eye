@@ -33,3 +33,8 @@ acceptance.json
 
 # ── ハッカソン内部メモ（billing ID / プロジェクトID / SA番号を含むため公開しない） ──
 docs/hackathon/
+
+# ── デモ動画（巨大・GitHub でなく YouTube で公開する） ──
+Video/
+*.mov
+*.mp4
