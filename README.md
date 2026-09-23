@@ -8,8 +8,7 @@ Gemini 2.5 + Google ADK + Cloud Run で動く「投球コーチ・エージェ�
 > 前身の「大谷/山本コピー度」比較から、**理想レンジ + 傷害予防 + 効率**の純粋分析へ転換。
 > 単眼2Dカメラの限界を **測れたフリせず誠実に** 扱うことに全振りしている。
 
-**🌐 稼働中:** https://pitch-coach-676502524586.asia-northeast1.run.app
-（トレース可視化 UI: `/dev-ui/`）
+**公開運用終了（2026-09-23）:** ライブデモ（Cloud Run）は終了しました。動作は下記の YouTube デモと ProtoPedia で、コードは本リポジトリで閲覧できます。
 
 ---
 
@@ -73,6 +72,8 @@ Gemini が指示を無視して先にフォーム分析を呼ぼうとしても�
 ---
 
 ## 試す
+
+※ 下記の URL は公開運用終了済み（2026-09-23）。手順は自分で再デプロイしたときの参考として残している。
 
 ```bash
 URL="https://pitch-coach-676502524586.asia-northeast1.run.app"
@@ -146,7 +147,7 @@ docs/               # design.md（設計 v2）+ codex-reviews（第二意見の�
 
 ## ステータス
 
-- ✅ Cloud Run で自律エージェント稼働中（安全→ワークロード→フォームのツール自律判断・物理ガード）
+- ✅ Cloud Run で自律エージェントを稼働（2026-07-08〜2026-09-23、公開運用終了）（安全→ワークロード→フォームのツール自律判断・物理ガード）
 - ✅ core（TS）46 tests / agent（Python）35 tests pass
 - 🚧 ブラウザ統合（MediaPipe → landmark JSON → エージェント POST）
 - 🚧 Review / Efficiency サブスコア（現状は正直に `suppressed` で返す）
